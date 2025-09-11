@@ -59,8 +59,8 @@
 
                     <!-- Header top Wrapper Start -->
                     <div class="header-top-btn">
-                        <a href="login.html">Login</a>
-                        <a href="register.html">Register</a>
+                        <a href="./login">Login</a>
+                        <a href="./register">Register</a>
                     </div>
                     <!-- Header top Wrapper End -->
 
@@ -98,12 +98,12 @@
                             <li>
                                 <a href="#">Shop</a>
                                 <ul class="sub-menu">
-                                    <li><a href="shop-grid.html">Shop Grid</a></li>
-                                    <li><a href="shop-left-sidebar.html">Shop left Sidebar</a></li>
-                                    <li><a href="shop-right-sidebar.html">Shop Right Sidebar</a></li>
-                                    <li><a href="product-details-left-sidebar.html">Product Details Left Sidebar</a>
+                                    <li><a href="./shop-grid">Shop Grid</a></li>
+                                    <li><a href="./shop-left-sidebar">Shop left Sidebar</a></li>
+                                    <li><a href="./shop-right-sidebar">Shop Right Sidebar</a></li>
+                                    <li><a href="./product-details-left-sidebar">Product Details Left Sidebar</a>
                                     </li>
-                                    <li><a href="product-details-right-sidebar.html">Product Details Right Sidebar</a>
+                                    <li><a href="./product-details-right-sidebar">Product Details Right Sidebar</a>
                                     </li>
                                 </ul>
                             </li>
@@ -111,33 +111,33 @@
                                 <a href="#">Pages </a>
                                 <ul class="sub-menu">
                                     <li><a href="./about">About Us</a></li>
-                                    <li><a href="cart.html">Cart</a></li>
-                                    <li><a href="compare.html">Compare</a></li>
-                                    <li><a href="wishlist.html">Wishlist</a></li>
-                                    <li><a href="empty-cart.html">Empty Cart</a></li>
-                                    <li><a href="checkout.html">Checkout</a></li>
-                                    <li><a href="my-account.html">My Account</a></li>
-                                    <li><a href="login.html">Login</a></li>
-                                    <li><a href="register.html">Register</a></li>
-                                    <li><a href="project-gallery.html">Project Gallery</a></li>
-                                    <li><a href="project-details.html">Project Details</a></li>
-                                    <li><a href="our-team.html">Team</a></li>
-                                    <li><a href="team-profile.html">Team Profile</a></li>
-                                    <li><a href="faq.html">FAQ</a></li>
-                                    <li><a href="404-error.html">404 Error</a></li>
+                                    <li><a href="./cart">Cart</a></li>
+                                    <li><a href="./compare">Compare</a></li>
+                                    <li><a href="./wishlist">Wishlist</a></li>
+                                    <li><a href="./empty-cart">Empty Cart</a></li>
+                                    <li><a href="./checkout">Checkout</a></li>
+                                    <li><a href="./my-account">My Account</a></li>
+                                    <li><a href="./login">Login</a></li>
+                                    <li><a href="./register">Register</a></li>
+                                    <li><a href="./project-gallery">Project Gallery</a></li>
+                                    <li><a href="./project-details">Project Details</a></li>
+                                    <li><a href="./our-team">Team</a></li>
+                                    <li><a href="./team-profile">Team Profile</a></li>
+                                    <li><a href="./faq">FAQ</a></li>
+                                    <li><a href="./404-error">404 Error</a></li>
                                 </ul>
                             </li>
                             <li>
                                 <a href="#">Blog</a>
                                 <ul class="sub-menu">
-                                    <li><a href="blog-grid.html">Blog Grid</a></li>
-                                    <li><a href="blog-left-sidebar.html">Blog Left Sidebar</a></li>
-                                    <li><a href="blog-right-sidebar.html">Blog Right Sidebar</a></li>
-                                    <li><a href="blog-details-left-sidebar.html">Blog Details Left Sidebar</a></li>
-                                    <li><a href="blog-details-right-sidebar.html">Blog Details Right Sidebar</a></li>
+                                    <li><a href="./blog-grid">Blog Grid</a></li>
+                                    <li><a href="./blog-left-sidebar">Blog Left Sidebar</a></li>
+                                    <li><a href="./blog-right-sidebar">Blog Right Sidebar</a></li>
+                                    <li><a href="./blog-details-left-sidebar">Blog Details Left Sidebar</a></li>
+                                    <li><a href="./blog-details-right-sidebar">Blog Details Right Sidebar</a></li>
                                 </ul>
                             </li>
-                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="./contact">Contact</a></li>
                         </ul>
 
                     </div>
@@ -300,8 +300,8 @@
 
             <!-- Header top Button Start -->
             <div class="header-top-btn">
-                <a href="login.html">Login</a>
-                <a href="register.html">Register</a>
+                <a href="./login">Login</a>
+                <a href="./register">Register</a>
             </div>
             <!-- Header top Button End -->
 
@@ -328,44 +328,44 @@
                     <li>
                         <a href="#">Shop</a>
                         <ul class="sub-menu">
-                            <li><a href="shop-grid.html">Shop Grid</a></li>
-                            <li><a href="shop-left-sidebar.html">Shop left Sidebar</a></li>
-                            <li><a href="shop-right-sidebar.html">Shop Right Sidebar</a></li>
-                            <li><a href="product-details-left-sidebar.html">Product Details Left Sidebar</a></li>
-                            <li><a href="product-details-right-sidebar.html">Product Details Right Sidebar</a></li>
+                            <li><a href="./shop-grid">Shop Grid</a></li>
+                            <li><a href="./shop-left-sidebar">Shop left Sidebar</a></li>
+                            <li><a href="./shop-right-sidebar">Shop Right Sidebar</a></li>
+                            <li><a href="./product-details-left-sidebar">Product Details Left Sidebar</a></li>
+                            <li><a href="./product-details-right-sidebar">Product Details Right Sidebar</a></li>
                         </ul>
                     </li>
                     <li>
                         <a href="#">Pages </a>
                         <ul class="sub-menu">
                             <li><a href="./about">About Us</a></li>
-                            <li><a href="cart.html">Cart</a></li>
-                            <li><a href="compare.html">Compare</a></li>
-                            <li><a href="wishlist.html">Wishlist</a></li>
-                            <li><a href="empty-cart.html">Empty Cart</a></li>
-                            <li><a href="checkout.html">Checkout</a></li>
-                            <li><a href="my-account.html">My Account</a></li>
-                            <li><a href="login.html">Login</a></li>
-                            <li><a href="register.html">Register</a></li>
-                            <li><a href="project-gallery.html">Project Gallery</a></li>
-                            <li><a href="project-details.html">Project Details</a></li>
-                            <li><a href="our-team.html">Team</a></li>
-                            <li><a href="team-profile.html">Team Profile</a></li>
-                            <li><a href="faq.html">FAQ</a></li>
-                            <li><a href="404-error.html">404 Error</a></li>
+                            <li><a href="cart">Cart</a></li>
+                            <li><a href="./compare">Compare</a></li>
+                            <li><a href="./wishlist">Wishlist</a></li>
+                            <li><a href="./empty-cart">Empty Cart</a></li>
+                            <li><a href="./checkout">Checkout</a></li>
+                            <li><a href="./my-account">My Account</a></li>
+                            <li><a href="./login">Login</a></li>
+                            <li><a href="./register">Register</a></li>
+                            <li><a href="./project-gallery">Project Gallery</a></li>
+                            <li><a href="./project-details">Project Details</a></li>
+                            <li><a href="./our-team">Team</a></li>
+                            <li><a href="./team-profile">Team Profile</a></li>
+                            <li><a href="./faq">FAQ</a></li>
+                            <li><a href="./404-error">404 Error</a></li>
                         </ul>
                     </li>
                     <li>
                         <a href="#">Blog</a>
                         <ul class="sub-menu">
-                            <li><a href="blog-grid.html">Blog Grid</a></li>
-                            <li><a href="blog-left-sidebar.html">Blog Left Sidebar</a></li>
-                            <li><a href="blog-right-sidebar.html">Blog Right Sidebar</a></li>
-                            <li><a href="blog-details-left-sidebar.html">Blog Details Left Sidebar</a></li>
-                            <li><a href="blog-details-right-sidebar.html">Blog Details Right Sidebar</a></li>
+                            <li><a href="./blog-grid">Blog Grid</a></li>
+                            <li><a href="./blog-left-sidebar">Blog Left Sidebar</a></li>
+                            <li><a href="./blog-right-sidebar">Blog Right Sidebar</a></li>
+                            <li><a href="./blog-details-left-sidebar">Blog Details Left Sidebar</a></li>
+                            <li><a href="./blog-details-right-sidebar">Blog Details Right Sidebar</a></li>
                         </ul>
                     </li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="./contact">Contact</a></li>
                 </ul>
 
             </div>
