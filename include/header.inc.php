@@ -91,7 +91,7 @@
                             <li>
                                 <a href="#">Services</a>
                                 <ul class="sub-menu">
-                                    <li><a href="./services">Services</a></li>
+                                    <li><a href="./service">Services</a></li>
                                     <li><a href="./service-details">Services Details</a></li>
                                 </ul>
                             </li>
@@ -321,7 +321,7 @@
                     <li>
                         <a href="#">Services</a>
                         <ul class="sub-menu">
-                            <li><a href="./services">Services</a></li>
+                            <li><a href="./service">Services</a></li>
                             <li><a href="./service-details">Services Details</a></li>
                         </ul>
                     </li>
@@ -375,4 +375,5 @@
     </div>
     <!-- Mobile Menu End -->
 </body>
-    </html>
+
+</html>

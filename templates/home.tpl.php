@@ -8,7 +8,7 @@
         <div class="section slider-section">
 
             <!-- Slider Section Start -->
-            <div class="single-slider" style="background-image: url(assets/images/slider/slider-bg.jpg);">
+            <div class="single-slider" style="background-image: url(assets/images/slider/slider-bg.webp);">
                 <div class="container">
 
                     <!-- Slider Section Start -->
@@ -25,7 +25,7 @@
                 <!-- Slider Images Start -->
                 <div class="slider-images">
                     <div class="image" data-aos="fade-left" data-aos-delay="1000">
-                        <img src="assets/images/slider/slider-2.png" alt="Slider">
+                        <img src="assets/images/slider/slider-2.webp" alt="Slider">
                     </div>
                 </div>
                 <!-- Slider Images End -->
@@ -33,7 +33,7 @@
                 <!-- Slider Images Start -->
                 <div class="slider-images-02">
                     <div class="image" data-aos="fade-right" data-aos-delay="1300">
-                        <img src="assets/images/slider/slider-1.png" alt="Slider">
+                        <img src="assets/images/slider/slider-1.webp" alt="Slider">
                     </div>
                 </div>
                 <!-- Slider Images End -->
@@ -54,7 +54,7 @@
                             <!-- About Images Start -->
                             <div class="about-images">
                                 <div class="images" data-aos="fade-right" data-aos-delay="200">
-                                    <img src="assets/images/about/about.png" alt="About">
+                                    <img src="assets/images/about/about.webp" alt="About">
                                 </div>
                                 <div class="exprience" data-aos="fade-up" data-aos-delay="400">
                                     <p><strong>30</strong> years Exprience</p>
@@ -117,7 +117,7 @@
             <div class="container">
                 <div class="section-padding-02 position-relative">
 
-                    <img class="services-shape" src="assets/images/services.png" alt="Service">
+                    <img class="services-shape" src="assets/images/services.webp" alt="Service">
 
                     <!-- Section Title Start -->
                     <div class="section-title text-center">
@@ -588,12 +588,12 @@
                             <p>Car servicing rationally encounter consequences extremely painful. Nor again is there anyone who loves or pursues of more than a quality servicing is very important </p>
                             <a href="contact.html" class="btn btn-custom-01 btn-hover-white">Get a Quote</a>
                         </div>
-                        <img class="shape" src="assets/images/call-to-action.png" alt="Call to Action">
+                        <img class="shape" src="assets/images/call-to-action.webp" alt="Call to Action">
                     </div>
                     <!-- Call to Action Content End -->
 
                     <!-- Call to Action Images Start -->
-                    <div class="call-to-action-images" style="background-image: url(assets/images/call-to-action-bg.jpg);"></div>
+                    <div class="call-to-action-images" style="background-image: url(assets/images/call-to-action-bg.webp);"></div>
                     <!-- Call to Action Images End -->
 
                 </div>
@@ -622,7 +622,7 @@
 
                                 <p>Trusted and reliable service is our main goal extremely painful. Nor again is there anyone who loves our to take a trivial example, which of us undertakes chooses</p>
 
-                                <img src="assets/images/choose/choose.png" alt="Choose">
+                                <img src="assets/images/choose/choose.webp" alt="Choose">
                             </div>
                             <!-- Why Choose Content End -->
                         </div>
@@ -722,7 +722,7 @@
                             <div class="single-work" data-aos="fade-up" data-aos-delay="100">
                                 <span class="number">01</span>
                                 <div class="content-wrapper">
-                                    <img src="assets/images/work/work-1.png" alt="Work">
+                                    <img src="assets/images/work/work-1.webp" alt="Work">
                                     <h4 class="title"><a href="#">Book appointment</a></h4>
                                 </div>
                             </div>
@@ -733,7 +733,7 @@
                             <div class="single-work" data-aos="fade-up" data-aos-delay="200">
                                 <span class="number">02</span>
                                 <div class="content-wrapper">
-                                    <img src="assets/images/work/work-2.png" alt="Work">
+                                    <img src="assets/images/work/work-2.webp" alt="Work">
                                     <h4 class="title"><a href="#">Bring your Vehical</a></h4>
                                 </div>
                             </div>
@@ -744,7 +744,7 @@
                             <div class="single-work" data-aos="fade-up" data-aos-delay="300">
                                 <span class="number">03</span>
                                 <div class="content-wrapper">
-                                    <img src="assets/images/work/work-3.png" alt="Work">
+                                    <img src="assets/images/work/work-3.webp" alt="Work">
                                     <h4 class="title"><a href="#">Get it Repair</a></h4>
                                 </div>
                             </div>
@@ -755,7 +755,7 @@
                             <div class="single-work" data-aos="fade-up" data-aos-delay="400">
                                 <span class="number">04</span>
                                 <div class="content-wrapper">
-                                    <img src="assets/images/work/work-4.png" alt="Work">
+                                    <img src="assets/images/work/work-4.webp" alt="Work">
                                     <h4 class="title"><a href="#">Ready for Deliver</a></h4>
                                 </div>
                             </div>
@@ -790,7 +790,7 @@
                     <!-- Testimonials Items Start -->
                     <div class="testimonials-items testimonial-active">
 
-                        <img class="shape" src="assets/images/testimonials.png" alt="Testimonials">
+                        <img class="shape" src="assets/images/testimonials.webp" alt="Testimonials">
 
                         <img class="quote" src="assets/images/quote.svg" alt="quote">
 
@@ -799,7 +799,7 @@
                                 <div class="swiper-slide">
                                     <!-- Single Testimonials Start -->
                                     <div class="single-testimonials">
-                                        <img class="author" src="assets/images/author/author-01.jpg" alt="Author">
+                                        <img class="author" src="assets/images/author/author-01.webp" alt="Author">
                                         <h3 class="name">Crystopher Lopez</h3>
                                         <p>Great service makes me happy, my car is like the most the new one is our main goal extremely painful again is there anyone who loves our to take</p>
                                         <div class="rating">
@@ -815,7 +815,7 @@
                                 <div class="swiper-slide">
                                     <!-- Single Testimonials Start -->
                                     <div class="single-testimonials">
-                                        <img class="author" src="assets/images/author/author-02.jpg" alt="Author">
+                                        <img class="author" src="assets/images/author/author-02.webp" alt="Author">
                                         <h3 class="name">Crystopher Lopez</h3>
                                         <p>Great service makes me happy, my car is like the most the new one is our main goal extremely painful again is there anyone who loves our to take</p>
                                         <div class="rating">
@@ -880,7 +880,7 @@
                                 <!-- Single Blog Start -->
                                 <div class="single-blog" data-aos="fade-up" data-aos-delay="200">
                                     <div class="blog-image">
-                                        <a href="blog-details-right-sidebar.html"><img src="assets/images/blog/blog-01.jpg" alt="Blog"></a>
+                                        <a href="blog-details-right-sidebar.html"><img src="assets/images/blog/blog-01.webp" alt="Blog"></a>
                                     </div>
                                     <div class="blog-content">
                                         <ul class="meta">
@@ -897,7 +897,7 @@
                                 <!-- Single Blog Start -->
                                 <div class="single-blog" data-aos="fade-up" data-aos-delay="400">
                                     <div class="blog-image">
-                                        <a href="blog-details-right-sidebar.html"><img src="assets/images/blog/blog-02.jpg" alt="Blog"></a>
+                                        <a href="blog-details-right-sidebar.html"><img src="assets/images/blog/blog-02.webp" alt="Blog"></a>
                                     </div>
                                     <div class="blog-content">
                                         <ul class="meta">
@@ -914,7 +914,7 @@
                                 <!-- Single Blog Start -->
                                 <div class="single-blog" data-aos="fade-up" data-aos-delay="600">
                                     <div class="blog-image">
-                                        <a href="blog-details-right-sidebar.html"><img src="assets/images/blog/blog-03.jpg" alt="Blog"></a>
+                                        <a href="blog-details-right-sidebar.html"><img src="assets/images/blog/blog-03.webp" alt="Blog"></a>
                                     </div>
                                     <div class="blog-content">
                                         <ul class="meta">
@@ -956,7 +956,7 @@
 
                                 <!-- Single Brand Start -->
                                 <div class="single-brand">
-                                    <img src="assets/images/brand/brand-01.png" alt="Brand">
+                                    <img src="assets/images/brand/brand-01.webp" alt="Brand">
                                 </div>
                                 <!-- Single Brand End -->
 
@@ -965,7 +965,7 @@
 
                                 <!-- Single Brand Start -->
                                 <div class="single-brand">
-                                    <img src="assets/images/brand/brand-02.png" alt="Brand">
+                                    <img src="assets/images/brand/brand-02.webp" alt="Brand">
                                 </div>
                                 <!-- Single Brand End -->
 
@@ -974,7 +974,7 @@
 
                                 <!-- Single Brand Start -->
                                 <div class="single-brand">
-                                    <img src="assets/images/brand/brand-03.png" alt="Brand">
+                                    <img src="assets/images/brand/brand-03.webp" alt="Brand">
                                 </div>
                                 <!-- Single Brand End -->
 
@@ -983,7 +983,7 @@
 
                                 <!-- Single Brand Start -->
                                 <div class="single-brand">
-                                    <img src="assets/images/brand/brand-04.png" alt="Brand">
+                                    <img src="assets/images/brand/brand-04.webp" alt="Brand">
                                 </div>
                                 <!-- Single Brand End -->
 

@@ -21,8 +21,8 @@ if ($request === $APP_ROOT) {
     require $TEMPLATE_LOAD . '/service.tpl.php';
 } else if ($request === $APP_ROOT . '/service-details') {
     require $TEMPLATE_LOAD . '/service-details.tpl.php';
-} else if ($request === $APP_ROOT . '/services') {
-    require $TEMPLATE_LOAD . '/services.tpl.php';
+} else if ($request === $APP_ROOT . '/service') {
+    require $TEMPLATE_LOAD . '/service.tpl.php';
 } else if ($request === $APP_ROOT . '/about') {
     require $TEMPLATE_LOAD . '/about.tpl.php';
 } else {
